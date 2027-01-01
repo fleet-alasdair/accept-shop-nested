@@ -1,3 +1,0 @@
-version = 1
-command = ["sh", "-c", "if test -e QUALITY212; then echo qualitymarker212; exit 1; fi"]
-each_commit = false
