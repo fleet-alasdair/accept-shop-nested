@@ -1,3 +1,0 @@
-version = 1
-command = ["sh", "-c", "if test -f trial212-check && test -f FAIL; then echo middle212; exit 1; fi"]
-each_commit = true
