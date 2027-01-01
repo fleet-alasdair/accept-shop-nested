@@ -1,0 +1,16 @@
+name: check212
+on:
+  push:
+    branches: [trial212n-qualityhc]
+permissions:
+  contents: read
+jobs:
+  check212:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          if test -e FAIL && test "$GITHUB_RUN_ATTEMPT" = 1; then
+            echo "marker212 attempt $GITHUB_RUN_ATTEMPT"
+            exit 1
+          fi
